@@ -1,4 +1,4 @@
-module github.com/yourname/aegis-nexus-ai
+module github.com/Malik-Hadi/aegis-nexus-ai
 
 go 1.26.0
 
